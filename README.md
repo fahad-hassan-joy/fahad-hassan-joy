@@ -1,4 +1,4 @@
-<img width="100%" src="header(1).svg" alt="Fahad Hassan Joy" />
+<img width="100%" src="header (1).svg" alt="Fahad Hassan Joy" />
 
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Web+Developer+%7C+Frontend+%26+PHP;Building+beautiful+web+experiences;Weather+%7C+Streaming+%7C+Real-time+Apps;Always+learning%2C+always+shipping" alt="Typing SVG" />
