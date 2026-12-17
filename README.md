@@ -1,4 +1,4 @@
-<p align="center">
+<img width="425" height="425" alt="image" src="https://github.com/user-attachments/assets/ce5fcdee-f67b-40fe-ba22-031d380db418" /><p align="center">
   <img width="100%" src="header (1).svg" alt="Fahad Hassan Joy" />
   <img src="typing.svg" alt="Typing animation" />
 </p>
@@ -66,7 +66,6 @@ const fahad = {
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
   <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
 </p>
 
 ### 🌌 Web Graphics & Visuals
@@ -93,9 +92,6 @@ const fahad = {
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
@@ -108,7 +104,7 @@ const fahad = {
 | :--- | :--- | :--- |
 | 🌤️ [**Weather Forecast**](https://github.com/fahad-hassan-joy/Weather-Forecast) | Real-time weather & AQI for 64 BD districts and global cities, with animated UI and PDF export | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white) |
 | 📺 [**RedWhite TV**](https://github.com/fahad-hassan-joy/RedWhite-TV) | M3U/M3U8 live stream web player with category filters, search, and keyboard navigation | ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HLS](https://img.shields.io/badge/HLS.js-d90429?style=flat-square) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| 🌊 [**WavePulse**](https://github.com/fahad-hassan-joy/WavePulse) | Interactive wave web project | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| 📻 [**WavePulse-Radio**](https://github.com/fahad-hassan-joy/WavePulse-Radio) | Interactive wave web project | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 ---
 
