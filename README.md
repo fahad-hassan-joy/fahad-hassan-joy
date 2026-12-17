@@ -1,4 +1,4 @@
-<img width="425" height="425" alt="image" src="https://github.com/user-attachments/assets/ce5fcdee-f67b-40fe-ba22-031d380db418" /><p align="center">
+
   <img width="100%" src="header (1).svg" alt="Fahad Hassan Joy" />
   <img src="typing.svg" alt="Typing animation" />
 </p>
