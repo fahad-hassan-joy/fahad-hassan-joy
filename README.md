@@ -1,6 +1,5 @@
-<img width="100%" src="header (1).svg" alt="Fahad Hassan Joy" />
-
 <p align="center">
+  <img width="100%" src="header (1).svg" alt="Fahad Hassan Joy" />
   <img src="typing.svg" alt="Typing animation" />
 </p>
 
