@@ -1,4 +1,4 @@
-
+<p align="center">
   <img width="100%" src="header (1).svg" alt="Fahad Hassan Joy" />
   <img src="typing.svg" alt="Typing animation" />
 </p>
@@ -7,6 +7,7 @@
   <img src="https://komarev.com/ghpvc/?username=fahad-hassan-joy&label=PROFILE%20VIEWS&style=for-the-badge&color=blueviolet" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/fahad-hassan-joy?label=FOLLOWERS&style=for-the-badge&color=0A7CFF" alt="Followers" />
   <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/fahad-hassan-joy&query=$.public_repos&label=REPOS&style=for-the-badge&color=success" alt="Repos" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://ghrs.vercel.app/api/contributions/fahad-hassan-joy&query=$.contributions&label=CONTRIBUTIONS&style=for-the-badge&color=ff6f61" alt="Contributions" />
 </p>
 
 ---
@@ -104,7 +105,7 @@ const fahad = {
 | :--- | :--- | :--- |
 | 🌤️ [**Weather Forecast**](https://github.com/fahad-hassan-joy/Weather-Forecast) | Real-time weather & AQI for 64 BD districts and global cities, with animated UI and PDF export | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white) |
 | 📺 [**RedWhite TV**](https://github.com/fahad-hassan-joy/RedWhite-TV) | M3U/M3U8 live stream web player with category filters, search, and keyboard navigation | ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HLS](https://img.shields.io/badge/HLS.js-d90429?style=flat-square) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| 📻 [**WavePulse-Radio**](https://github.com/fahad-hassan-joy/WavePulse-Radio) | Interactive wave web project | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| 📻 [**WavePulse-Radio**](https://github.com/fahad-hassan-joy/WavePulse-Radio) | Interactive wave web project | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 ---
 
