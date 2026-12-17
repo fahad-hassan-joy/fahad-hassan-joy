@@ -7,7 +7,6 @@
   <img src="https://komarev.com/ghpvc/?username=fahad-hassan-joy&label=PROFILE%20VIEWS&style=for-the-badge&color=blueviolet" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/fahad-hassan-joy?label=FOLLOWERS&style=for-the-badge&color=0A7CFF" alt="Followers" />
   <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/fahad-hassan-joy&query=$.public_repos&label=REPOS&style=for-the-badge&color=success" alt="Repos" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://ghrs.vercel.app/api/contributions/fahad-hassan-joy&query=$.contributions&label=CONTRIBUTIONS&style=for-the-badge&color=ff6f61" alt="Contributions" />
 </p>
 
 ---
