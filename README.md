@@ -6,7 +6,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=fahad-hassan-joy&label=PROFILE%20VIEWS&style=for-the-badge&color=blueviolet" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/fahad-hassan-joy?label=FOLLOWERS&style=for-the-badge&color=0A7CFF" alt="Followers" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffahad-hassan-joy&query=%24.public_repos&label=REPOS&style=for-the-badge&color=success" alt="Repos" />
+  <img src="https://img.shields.io/badge/REPOS-8-success?style=for-the-badge" alt="Repos" />
 </p>
 
 ---
