@@ -31,7 +31,7 @@ const fahad = {
 
   focus: {
     frontend: ["HTML5", "CSS3", "JavaScript", "Responsive UI", "Animations"],
-    backend: ["PHP", "REST APIs", "Caching"],
+    backend: ["PHP", "REST APIs", "Caching", "Laravel", "MySQL"],
     graphics: ["WebGL", "Canvas", "SVG"]
   },
 
