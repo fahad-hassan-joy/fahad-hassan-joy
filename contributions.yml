@@ -109,4 +109,3 @@ jobs:
             git commit -m "Update contributions badge" &&
             git push
           )
-
