@@ -7,9 +7,10 @@
   <img src="https://komarev.com/ghpvc/?username=fahad-hassan-joy&label=PROFILE%20VIEWS&style=for-the-badge&color=blueviolet" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/fahad-hassan-joy?label=FOLLOWERS&style=for-the-badge&color=0A7CFF" alt="Followers" />
   <img src="https://img.shields.io/badge/REPOS-12-success?style=for-the-badge" alt="Repos" />
-  <img src="./contributions.svg"
-     alt="GitHub Contributions"
-     height="28" />
+  <a href="https://gitarena.dev/u/fahad-hassan-joy">
+  <img src="https://gitarena.dev/api/badge/fahad-hassan-joy?timeframe=year&theme=dark&color=blue"
+       alt="GitHub Contribution Stats" />
+</a>
 
 
 
