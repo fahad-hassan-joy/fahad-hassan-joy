@@ -10,7 +10,6 @@
   
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Ffahad-hassan-joy%3Fy%3Dlast&query=%24.total.lastYear&label=CONTRIBUTIONS&style=for-the-badge&color=00C853" alt="GitHub Contributions" />
 
-
 </p>
 
 ---
