@@ -109,17 +109,47 @@ const fahad = {
 
 ---
 
-## 📊 GitHub Analytics
+name: GitHub Stats Cards
 
-<p align="center">
-  <img height="170" src="stats.svg" alt="GitHub Stats" />
-  <img height="170" src="top-langs.svg" alt="Top Languages" />
-</p>
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
 
-<p align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</p>
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
 
+      - name: Generate Stats SVG
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          username: fahad-hassan-joy
+          type: stats
+          show_icons: true
+          theme: tokyonight
+          hide_border: true
+          path: stats.svg
+
+      - name: Generate Top Langs SVG
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          username: fahad-hassan-joy
+          type: top-langs
+          layout: compact
+          theme: tokyonight
+          hide_border: true
+          path: top-langs.svg
+
+      - name: Commit SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@github.com"
+          git add stats.svg top-langs.svg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update GitHub stats SVGs" && git push)
 
 
 
