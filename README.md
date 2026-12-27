@@ -112,13 +112,14 @@ const fahad = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fahad-hassan-joy&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahad-hassan-joy&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://vercel.app" />
+  <img height="170" src="https://vercel.app" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=fahad-hassan-joy&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ---
 
