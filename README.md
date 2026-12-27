@@ -112,13 +112,14 @@ const fahad = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://[DOMAIN_1]/api?username=fahad-hassan-joy&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://[DOMAIN_2]/api/top-langs/?username=fahad-hassan-joy&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="stats.svg" alt="GitHub Stats" />
+  <img height="170" src="top-langs.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://[DOMAIN_3]?user=fahad-hassan-joy&theme=tokyonight&hide_border=true" />
+  <img src="https://demolab.com" alt="GitHub Streak" />
 </p>
+
 
 
 
