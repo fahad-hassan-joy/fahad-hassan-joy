@@ -117,8 +117,9 @@ const fahad = {
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=fahad-hassan-joy&theme=tokyonight&hide_border=true" />
+  <img src="https://demolab.com" />
 </p>
+
 
 
 ---
